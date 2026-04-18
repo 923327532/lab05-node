@@ -1,0 +1,122 @@
+{
+  "tickets": [
+    {
+      "id": "0dba6d3b-95d1-4723-ae99-b2df27db255f",
+      "title": "Ticket de prueba 1",
+      "description": "Descripción del ticket",
+      "status": "nuevo",
+      "priority": "high",
+      "assignedUser": null
+    },
+    {
+      "id": "99dd1f96-1ddf-498f-b377-808adcef491a",
+      "title": "Ticket de prueba 2",
+      "description": "Discoteca",
+      "status": "nuevo",
+      "priority": "high",
+      "assignedUser": null
+    },
+    {
+      "id": "4927ce68-879e-468d-96f5-d6e1a9262406",
+      "title": "Ticket de prueba 3",
+      "description": "restaurante",
+      "status": "nuevo",
+      "priority": "high",
+      "assignedUser": null
+    },
+    {
+      "id": "425f66ee-a3f4-4dd3-8be6-7f0899bc72aa",
+      "title": "Ticket de prueba 4",
+      "description": "tienda de ropa",
+      "status": "nuevo",
+      "priority": "high",
+      "assignedUser": null
+    }
+  ],
+  "notifications": [
+    {
+      "id": "97d69a8e-c7cf-4f5b-9e56-324c8a6911d5",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema 1",
+      "status": "pending",
+      "ticketId": "35a57a4a-83b4-445f-9576-e8bd1450c42f"
+    },
+    {
+      "id": "663e7522-bdd2-4965-8d4c-77d648abc6c0",
+      "type": "email",
+      "message": "El ticket 35a57a4a-83b4-445f-9576-e8bd1450c42f fue asignado a Roberto lopez",
+      "status": "pending",
+      "ticketId": "35a57a4a-83b4-445f-9576-e8bd1450c42f"
+    },
+    {
+      "id": "bc3d97b9-5ccc-4845-8b1c-91c10401ef80",
+      "type": "push",
+      "message": "El ticket 35a57a4a-83b4-445f-9576-e8bd1450c42f cambió a asignado",
+      "status": "pending",
+      "ticketId": "35a57a4a-83b4-445f-9576-e8bd1450c42f"
+    },
+    {
+      "id": "a9c012ff-b1a0-4cc2-a240-c60a59e7ce17",
+      "type": "email",
+      "message": "Se ha generado una nueva alerta en el sistema de tickets de Tecsup",
+      "status": "pending",
+      "ticketId": "35a57a4a-83b4-445f-9576-e8bd1450c42f"
+    },
+    {
+      "id": "44019e19-14bb-4630-9d17-a5bc85b73fee",
+      "type": "email",
+      "message": "Se ha generado una nueva alerta en el sistema de tickets de Tecsup",
+      "status": "pending",
+      "ticketId": "35a57a4a-83b4-445f-9576-e8bd1450c42f"
+    },
+    {
+      "id": "32a36e66-f3a9-4eb9-89ea-45d8810937b0",
+      "type": "email",
+      "message": "Se ha generado una nueva alerta en el sistema de tickets de Tecsup",
+      "status": "pending",
+      "ticketId": "35a57a4a-83b4-445f-9576-e8bd1450c42f"
+    },
+    {
+      "id": "bfe2bb9c-a1cf-4e73-8f41-d97670070e9d",
+      "type": "email",
+      "message": "Se ha generado una nueva alerta en el sistema de tickets de Tecsup",
+      "status": "pending",
+      "ticketId": "35a57a4a-83b4-445f-9576-e8bd1450c42f"
+    },
+    {
+      "id": "0247d3aa-d274-4e6a-ac4b-41782f32c34c",
+      "type": "email",
+      "message": "Prueba de funcionamiento",
+      "status": "pending",
+      "ticketId": "35a57a4a"
+    },
+    {
+      "id": "1a50a304-8ff5-4f13-8301-bd463cc07f27",
+      "type": "email",
+      "message": "Nuevo ticket creado: Ticket de prueba 1",
+      "status": "pending",
+      "ticketId": "0dba6d3b-95d1-4723-ae99-b2df27db255f"
+    },
+    {
+      "id": "261ddc76-406c-41d1-a625-94f1ec4c3d53",
+      "type": "email",
+      "message": "Nuevo ticket creado: Ticket de prueba 2",
+      "status": "pending",
+      "ticketId": "99dd1f96-1ddf-498f-b377-808adcef491a"
+    },
+    {
+      "id": "b6685602-6a64-40a9-a7e3-df0ab9e76b41",
+      "type": "email",
+      "message": "Nuevo ticket creado: Ticket de prueba 3",
+      "status": "pending",
+      "ticketId": "4927ce68-879e-468d-96f5-d6e1a9262406"
+    },
+    {
+      "id": "bb282457-feef-459b-b5e5-495a2511b195",
+      "type": "email",
+      "message": "Nuevo ticket creado: Ticket de prueba 4",
+      "status": "pending",
+      "ticketId": "425f66ee-a3f4-4dd3-8be6-7f0899bc72aa"
+    }
+  ]
+}
